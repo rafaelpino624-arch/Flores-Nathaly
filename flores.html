@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti 🌼</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+background:linear-gradient(#020024,#090979,#00d4ff);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+overflow:hidden;
+}
+
+/* TEXTO */
+
+.mensaje{
+position:absolute;
+top:80px;
+text-align:center;
+color:white;
+animation: aparecer 3s ease;
+}
+
+.mensaje h1{
+font-size:40px;
+margin:0;
+}
+
+.mensaje h2{
+font-size:28px;
+color:pink;
+margin-top:10px;
+}
+
+/* JARDIN */
+
+.jardin{
+display:flex;
+gap:80px;
+position:absolute;
+bottom:80px;
+}
+
+.flor{
+position:relative;
+animation: crecer 2s ease forwards;
+}
+
+.tallo{
+width:8px;
+height:120px;
+background:green;
+margin:auto;
+}
+
+.centro{
+width:40px;
+height:40px;
+background:#8B4513;
+border-radius:50%;
+position:absolute;
+top:-20px;
+left:50%;
+transform:translateX(-50%);
+}
+
+.petalo{
+width:50px;
+height:50px;
+background:yellow;
+border-radius:50%;
+position:absolute;
+}
+
+.p1{ top:-40px; left:-30px;}
+.p2{ top:-40px; right:-30px;}
+.p3{ top:-70px; left:50%; transform:translateX(-50%);}
+.p4{ top:-10px; left:-50px;}
+.p5{ top:-10px; right:-50px;}
+
+@keyframes crecer{
+from{
+transform:scale(0);
+}
+to{
+transform:scale(1);
+}
+}
+
+.flor:hover{
+animation:mover 1s infinite alternate;
+}
+
+@keyframes mover{
+from{ transform:rotate(-5deg);}
+to{ transform:rotate(5deg);}
+}
+
+@keyframes aparecer{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="mensaje">
+<h1>Para ti mi amor 🌼</h1>
+<h2>Nathalys 💗</h2>
+</div>
+
+<div class="jardin">
+
+<div class="flor">
+<div class="tallo"></div>
+<div class="centro"></div>
+<div class="petalo p1"></div>
+<div class="petalo p2"></div>
+<div class="petalo p3"></div>
+<div class="petalo p4"></div>
+<div class="petalo p5"></div>
+</div>
+
+<div class="flor">
+<div class="tallo"></div>
+<div class="centro"></div>
+<div class="petalo p1"></div>
+<div class="petalo p2"></div>
+<div class="petalo p3"></div>
+<div class="petalo p4"></div>
+<div class="petalo p5"></div>
+</div>
+
+<div class="flor">
+<div class="tallo"></div>
+<div class="centro"></div>
+<div class="petalo p1"></div>
+<div class="petalo p2"></div>
+<div class="petalo p3"></div>
+<div class="petalo p4"></div>
+<div class="petalo p5"></div>
+</div>
+
+</div>
+
+</body>
+</html>
